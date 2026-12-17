@@ -1,0 +1,3 @@
+supplier,number,date,total,fees,company,din,product,qty,price,molecule,strength,form,pack,sku,payer
+Example Wholesale,TEST-001,2026-12-02,3025,25,Apotex,99000000,Sample atorvastatin,100,10,Atorvastatin,20 mg,Tablet,100,TEST-A,Apotex
+Example Wholesale,TEST-001,2026-12-02,3025,25,Teva Canada,99000001,Sample metformin,100,20,Metformin,500 mg,Tablet,100,TEST-B,Teva Canada
