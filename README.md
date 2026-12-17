@@ -17,8 +17,6 @@ Use Node 24, run `npm ci` followed by `npm run dev`, and open http://127.0.0.1:3
 
 - **Coverage Check** demonstrates an Ontario patient request, a pharmacy review and a patient-visible cost estimate. It uses fictional data and this browser’s storage. The route is disabled when the live Supabase URL is configured.
 
-For the submission recording, follow the [three-minute demo script](DEMO.md).
-
 ## Private pilot setup
 
 1. Create a dedicated Canadian-region Supabase project, run supabase/schema.sql once and confirm that the storage bucket is private. The application stores one versioned JSONB ledger per pharmacy with immutable calculation snapshots, approved terms, receipts, representative notes and a command log. A service-role API checks membership, restricts commands and projects only permitted fields. RLS and grants block direct browser access. The SQL functions commit approvals and post documents atomically. Keep service role keys on the server.
