@@ -2,6 +2,8 @@
 
 An Ontario pharmacy pilot for tracking purchases, estimated allowances, receipts and commercial relationships.
 
+[Week 1 project documentation](WEEK-1-PROJECT.md)
+
 ## Local preview
 
 Use Node 24, run `npm ci` followed by `npm run dev`, and open http://127.0.0.1:3000. Without Supabase environment variables the app opens a **fictional demo**. No mailbox, real account, regulatory check or model call is used. Edits stay in this browser's local storage under ledger-v3. Do not upload confidential data or use real credentials in the demo.
